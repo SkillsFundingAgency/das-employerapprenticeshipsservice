@@ -10,6 +10,7 @@ using SFA.DAS.EAS.Web.Authentication;
 using SFA.DAS.EAS.Web.Authorization;
 using SFA.DAS.EAS.Web.Cookies;
 using SFA.DAS.GovUK.Auth.Authentication;
+using PolicyNames = SFA.DAS.EAS.Web.Authentication.PolicyNames;
 using SFA.DAS.GovUK.Auth.Employer;
 using SFA.DAS.GovUK.Auth.Services;
 using EmployerClaims = SFA.DAS.EAS.Application.Infrastructure.EmployerClaims;
